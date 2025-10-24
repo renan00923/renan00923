@@ -1,0 +1,20 @@
+{
+    "name": "user/biblioteca",
+    "description": "Gerenciamento de livros",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "User\\Biblioteca\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Renan Aguiar, Alexandre Bezerra"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "vlucas/phpdotenv": "^5.6"
+    }
+}
